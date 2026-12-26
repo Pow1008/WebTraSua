@@ -1,0 +1,55 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\OS\\OneDrive\\Desktop\\BanTraSua\\BanTraSua\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{AAF5114C-BAAA-4113-B618-89B0A15832C8}|BanTraSua\\BanTraSua.csproj|C:\\Users\\OS\\OneDrive\\Desktop\\BanTraSua\\BanTraSua\\bantrasua\\views\\dangnhap\\dangnhap.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{AAF5114C-BAAA-4113-B618-89B0A15832C8}|BanTraSua\\BanTraSua.csproj|solutionrelative:bantrasua\\views\\dangnhap\\dangnhap.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AAF5114C-BAAA-4113-B618-89B0A15832C8}|BanTraSua\\BanTraSua.csproj|C:\\Users\\OS\\OneDrive\\Desktop\\BanTraSua\\BanTraSua\\bantrasua\\models\\giohang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AAF5114C-BAAA-4113-B618-89B0A15832C8}|BanTraSua\\BanTraSua.csproj|solutionrelative:bantrasua\\models\\giohang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "DangNhap.cshtml",
+              "DocumentMoniker": "C:\\Users\\OS\\OneDrive\\Desktop\\BanTraSua\\BanTraSua\\BanTraSua\\Views\\DangNhap\\DangNhap.cshtml",
+              "RelativeDocumentMoniker": "BanTraSua\\Views\\DangNhap\\DangNhap.cshtml",
+              "ToolTip": "C:\\Users\\OS\\OneDrive\\Desktop\\BanTraSua\\BanTraSua\\BanTraSua\\Views\\DangNhap\\DangNhap.cshtml",
+              "RelativeToolTip": "BanTraSua\\Views\\DangNhap\\DangNhap.cshtml",
+              "ViewState": "AgIAAOoAAAAAAAAAAAAAAAAAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-25T13:45:02.954Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "GioHang.cs",
+              "DocumentMoniker": "C:\\Users\\OS\\OneDrive\\Desktop\\BanTraSua\\BanTraSua\\BanTraSua\\Models\\GioHang.cs",
+              "RelativeDocumentMoniker": "BanTraSua\\Models\\GioHang.cs",
+              "ToolTip": "C:\\Users\\OS\\OneDrive\\Desktop\\BanTraSua\\BanTraSua\\BanTraSua\\Models\\GioHang.cs",
+              "RelativeToolTip": "BanTraSua\\Models\\GioHang.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-25T10:34:08.94Z",
+              "OwnerCaption": "%2"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

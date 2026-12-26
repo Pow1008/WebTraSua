@@ -1,0 +1,231 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\OS\\OneDrive\\Desktop\\BanTraSua\\BanTraSua\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{AAF5114C-BAAA-4113-B618-89B0A15832C8}|BanTraSua\\BanTraSua.csproj|C:\\Users\\OS\\OneDrive\\Desktop\\BanTraSua\\BanTraSua\\bantrasua\\views\\sanpham\\themvaogio.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{AAF5114C-BAAA-4113-B618-89B0A15832C8}|BanTraSua\\BanTraSua.csproj|solutionrelative:bantrasua\\views\\sanpham\\themvaogio.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AAF5114C-BAAA-4113-B618-89B0A15832C8}|BanTraSua\\BanTraSua.csproj|C:\\Users\\OS\\OneDrive\\Desktop\\BanTraSua\\BanTraSua\\bantrasua\\views\\sanpham\\danhsach.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{AAF5114C-BAAA-4113-B618-89B0A15832C8}|BanTraSua\\BanTraSua.csproj|solutionrelative:bantrasua\\views\\sanpham\\danhsach.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AAF5114C-BAAA-4113-B618-89B0A15832C8}|BanTraSua\\BanTraSua.csproj|C:\\Users\\OS\\OneDrive\\Desktop\\BanTraSua\\BanTraSua\\bantrasua\\views\\sanpham\\chitiet.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{AAF5114C-BAAA-4113-B618-89B0A15832C8}|BanTraSua\\BanTraSua.csproj|solutionrelative:bantrasua\\views\\sanpham\\chitiet.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AAF5114C-BAAA-4113-B618-89B0A15832C8}|BanTraSua\\BanTraSua.csproj|C:\\Users\\OS\\OneDrive\\Desktop\\BanTraSua\\BanTraSua\\bantrasua\\views\\dangnhap\\dangnhap.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{AAF5114C-BAAA-4113-B618-89B0A15832C8}|BanTraSua\\BanTraSua.csproj|solutionrelative:bantrasua\\views\\dangnhap\\dangnhap.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AAF5114C-BAAA-4113-B618-89B0A15832C8}|BanTraSua\\BanTraSua.csproj|C:\\Users\\OS\\OneDrive\\Desktop\\BanTraSua\\BanTraSua\\bantrasua\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{AAF5114C-BAAA-4113-B618-89B0A15832C8}|BanTraSua\\BanTraSua.csproj|solutionrelative:bantrasua\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AAF5114C-BAAA-4113-B618-89B0A15832C8}|BanTraSua\\BanTraSua.csproj|C:\\Users\\OS\\OneDrive\\Desktop\\BanTraSua\\BanTraSua\\bantrasua\\controllers\\sanphamcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AAF5114C-BAAA-4113-B618-89B0A15832C8}|BanTraSua\\BanTraSua.csproj|solutionrelative:bantrasua\\controllers\\sanphamcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AAF5114C-BAAA-4113-B618-89B0A15832C8}|BanTraSua\\BanTraSua.csproj|C:\\Users\\OS\\OneDrive\\Desktop\\BanTraSua\\BanTraSua\\bantrasua\\controllers\\dangnhapcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AAF5114C-BAAA-4113-B618-89B0A15832C8}|BanTraSua\\BanTraSua.csproj|solutionrelative:bantrasua\\controllers\\dangnhapcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AAF5114C-BAAA-4113-B618-89B0A15832C8}|BanTraSua\\BanTraSua.csproj|C:\\Users\\OS\\OneDrive\\Desktop\\BanTraSua\\BanTraSua\\bantrasua\\controllers\\hoadoncontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AAF5114C-BAAA-4113-B618-89B0A15832C8}|BanTraSua\\BanTraSua.csproj|solutionrelative:bantrasua\\controllers\\hoadoncontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AAF5114C-BAAA-4113-B618-89B0A15832C8}|BanTraSua\\BanTraSua.csproj|C:\\Users\\OS\\OneDrive\\Desktop\\BanTraSua\\BanTraSua\\bantrasua\\controllers\\giohangcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AAF5114C-BAAA-4113-B618-89B0A15832C8}|BanTraSua\\BanTraSua.csproj|solutionrelative:bantrasua\\controllers\\giohangcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AAF5114C-BAAA-4113-B618-89B0A15832C8}|BanTraSua\\BanTraSua.csproj|C:\\Users\\OS\\OneDrive\\Desktop\\BanTraSua\\BanTraSua\\bantrasua\\views\\giohang\\giohang.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{AAF5114C-BAAA-4113-B618-89B0A15832C8}|BanTraSua\\BanTraSua.csproj|solutionrelative:bantrasua\\views\\giohang\\giohang.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AAF5114C-BAAA-4113-B618-89B0A15832C8}|BanTraSua\\BanTraSua.csproj|C:\\Users\\OS\\OneDrive\\Desktop\\BanTraSua\\BanTraSua\\bantrasua\\views\\hoadon\\hoadon.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{AAF5114C-BAAA-4113-B618-89B0A15832C8}|BanTraSua\\BanTraSua.csproj|solutionrelative:bantrasua\\views\\hoadon\\hoadon.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AAF5114C-BAAA-4113-B618-89B0A15832C8}|BanTraSua\\BanTraSua.csproj|C:\\Users\\OS\\OneDrive\\Desktop\\BanTraSua\\BanTraSua\\bantrasua\\models\\model1.edmx||{C99AEA30-8E36-4515-B76F-496F5A48A6AA}|",
+      "RelativeMoniker": "D:0:0:{AAF5114C-BAAA-4113-B618-89B0A15832C8}|BanTraSua\\BanTraSua.csproj|solutionrelative:bantrasua\\models\\model1.edmx||{C99AEA30-8E36-4515-B76F-496F5A48A6AA}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "HoaDonController.cs",
+              "DocumentMoniker": "C:\\Users\\OS\\OneDrive\\Desktop\\BanTraSua\\BanTraSua\\BanTraSua\\Controllers\\HoaDonController.cs",
+              "RelativeDocumentMoniker": "BanTraSua\\Controllers\\HoaDonController.cs",
+              "ToolTip": "C:\\Users\\OS\\OneDrive\\Desktop\\BanTraSua\\BanTraSua\\BanTraSua\\Controllers\\HoaDonController.cs",
+              "RelativeToolTip": "BanTraSua\\Controllers\\HoaDonController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-22T06:22:58.602Z",
+              "IsPinned": true,
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "DanhSach.cshtml",
+              "DocumentMoniker": "C:\\Users\\OS\\OneDrive\\Desktop\\BanTraSua\\BanTraSua\\BanTraSua\\Views\\SanPham\\DanhSach.cshtml",
+              "RelativeDocumentMoniker": "BanTraSua\\Views\\SanPham\\DanhSach.cshtml",
+              "ToolTip": "C:\\Users\\OS\\OneDrive\\Desktop\\BanTraSua\\BanTraSua\\BanTraSua\\Views\\SanPham\\DanhSach.cshtml",
+              "RelativeToolTip": "BanTraSua\\Views\\SanPham\\DanhSach.cshtml",
+              "ViewState": "AgIAABsAAAAAAAAAAAAAADcAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-22T06:34:29.001Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "DangNhap.cshtml",
+              "DocumentMoniker": "C:\\Users\\OS\\OneDrive\\Desktop\\BanTraSua\\BanTraSua\\BanTraSua\\Views\\DangNhap\\DangNhap.cshtml",
+              "RelativeDocumentMoniker": "BanTraSua\\Views\\DangNhap\\DangNhap.cshtml",
+              "ToolTip": "C:\\Users\\OS\\OneDrive\\Desktop\\BanTraSua\\BanTraSua\\BanTraSua\\Views\\DangNhap\\DangNhap.cshtml",
+              "RelativeToolTip": "BanTraSua\\Views\\DangNhap\\DangNhap.cshtml",
+              "ViewState": "AgIAAJ8BAAAAAAAAAAAqwK4BAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-22T06:06:40.193Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ChiTiet.cshtml",
+              "DocumentMoniker": "C:\\Users\\OS\\OneDrive\\Desktop\\BanTraSua\\BanTraSua\\BanTraSua\\Views\\SanPham\\ChiTiet.cshtml",
+              "RelativeDocumentMoniker": "BanTraSua\\Views\\SanPham\\ChiTiet.cshtml",
+              "ToolTip": "C:\\Users\\OS\\OneDrive\\Desktop\\BanTraSua\\BanTraSua\\BanTraSua\\Views\\SanPham\\ChiTiet.cshtml",
+              "RelativeToolTip": "BanTraSua\\Views\\SanPham\\ChiTiet.cshtml",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAACsAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-22T08:23:56.48Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "GioHangController.cs",
+              "DocumentMoniker": "C:\\Users\\OS\\OneDrive\\Desktop\\BanTraSua\\BanTraSua\\BanTraSua\\Controllers\\GioHangController.cs",
+              "RelativeDocumentMoniker": "BanTraSua\\Controllers\\GioHangController.cs",
+              "ToolTip": "C:\\Users\\OS\\OneDrive\\Desktop\\BanTraSua\\BanTraSua\\BanTraSua\\Controllers\\GioHangController.cs",
+              "RelativeToolTip": "BanTraSua\\Controllers\\GioHangController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-22T06:17:58.366Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ThemVaoGio.cshtml",
+              "DocumentMoniker": "C:\\Users\\OS\\OneDrive\\Desktop\\BanTraSua\\BanTraSua\\BanTraSua\\Views\\SanPham\\ThemVaoGio.cshtml",
+              "RelativeDocumentMoniker": "BanTraSua\\Views\\SanPham\\ThemVaoGio.cshtml",
+              "ToolTip": "C:\\Users\\OS\\OneDrive\\Desktop\\BanTraSua\\BanTraSua\\BanTraSua\\Views\\SanPham\\ThemVaoGio.cshtml",
+              "RelativeToolTip": "BanTraSua\\Views\\SanPham\\ThemVaoGio.cshtml",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAAC8AAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-22T06:08:20.288Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "DangNhapController.cs",
+              "DocumentMoniker": "C:\\Users\\OS\\OneDrive\\Desktop\\BanTraSua\\BanTraSua\\BanTraSua\\Controllers\\DangNhapController.cs",
+              "RelativeDocumentMoniker": "BanTraSua\\Controllers\\DangNhapController.cs",
+              "ToolTip": "C:\\Users\\OS\\OneDrive\\Desktop\\BanTraSua\\BanTraSua\\BanTraSua\\Controllers\\DangNhapController.cs",
+              "RelativeToolTip": "BanTraSua\\Controllers\\DangNhapController.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAgwCAAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-22T05:38:19.395Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\OS\\OneDrive\\Desktop\\BanTraSua\\BanTraSua\\BanTraSua\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "BanTraSua\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\OS\\OneDrive\\Desktop\\BanTraSua\\BanTraSua\\BanTraSua\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "BanTraSua\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAADUBAAAAAAAAAAAqwFYBAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-22T06:15:08.907Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "SanPhamController.cs",
+              "DocumentMoniker": "C:\\Users\\OS\\OneDrive\\Desktop\\BanTraSua\\BanTraSua\\BanTraSua\\Controllers\\SanPhamController.cs",
+              "RelativeDocumentMoniker": "BanTraSua\\Controllers\\SanPhamController.cs",
+              "ToolTip": "C:\\Users\\OS\\OneDrive\\Desktop\\BanTraSua\\BanTraSua\\BanTraSua\\Controllers\\SanPhamController.cs",
+              "RelativeToolTip": "BanTraSua\\Controllers\\SanPhamController.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAIwC0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-22T06:04:15.609Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "GioHang.cshtml",
+              "DocumentMoniker": "C:\\Users\\OS\\OneDrive\\Desktop\\BanTraSua\\BanTraSua\\BanTraSua\\Views\\GioHang\\GioHang.cshtml",
+              "RelativeDocumentMoniker": "BanTraSua\\Views\\GioHang\\GioHang.cshtml",
+              "ToolTip": "C:\\Users\\OS\\OneDrive\\Desktop\\BanTraSua\\BanTraSua\\BanTraSua\\Views\\GioHang\\GioHang.cshtml",
+              "RelativeToolTip": "BanTraSua\\Views\\GioHang\\GioHang.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-22T08:51:42.663Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "HoaDon.cshtml",
+              "DocumentMoniker": "C:\\Users\\OS\\OneDrive\\Desktop\\BanTraSua\\BanTraSua\\BanTraSua\\Views\\HoaDon\\HoaDon.cshtml",
+              "RelativeDocumentMoniker": "BanTraSua\\Views\\HoaDon\\HoaDon.cshtml",
+              "ToolTip": "C:\\Users\\OS\\OneDrive\\Desktop\\BanTraSua\\BanTraSua\\BanTraSua\\Views\\HoaDon\\HoaDon.cshtml",
+              "RelativeToolTip": "BanTraSua\\Views\\HoaDon\\HoaDon.cshtml",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAcwCgAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-22T06:24:48.176Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Model1.edmx [Diagram1]",
+              "DocumentMoniker": "C:\\Users\\OS\\OneDrive\\Desktop\\BanTraSua\\BanTraSua\\BanTraSua\\Models\\Model1.edmx",
+              "RelativeDocumentMoniker": "BanTraSua\\Models\\Model1.edmx",
+              "ToolTip": "D:\\BanTraSua\\BanTraSua\\Models\\Model1.edmx [Diagram1]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001116|",
+              "WhenOpened": "2026-12-22T08:50:06.689Z",
+              "OwnerCaption": "%2"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

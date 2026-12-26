@@ -1,0 +1,52 @@
+﻿@model List<BanTraSua.Models.GioHang>
+@{
+    ViewBag.Title = "Giỏ hàng";
+}
+
+<h2 style="margin-top: 20px;">Giỏ hàng của bạn</h2>
+<hr />
+
+@if (Model == null || !Model.Any())
+{
+    <p>Giỏ hàng hiện đang trống.</p>
+    <a href="@Url.Action("DanhSach", "SanPham")" class="btn btn-primary">Quay lại danh sách sản phẩm</a>
+}
+else
+{
+    <table class="table table-bordered">
+        <thead>
+            <tr>
+                <th>Tên sản phẩm</th>
+                <th>Giá tiền</th>
+                <th>Số lượng</th>
+                <th>Thành tiền</th>
+                <th>Thao tác</th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var item in Model)
+            {
+                <tr>
+                    <td>@item.ProductName</td>
+                    <td>@String.Format("{0:N0} VNĐ", item.Price)</td>
+                    <td>@item.Quantity</td>
+                    <td>@String.Format("{0:N0} VNĐ", item.ThanhTien)</td>
+                    <td>
+                        <a href="@Url.Action("XoaKhoiGio", "GioHang", new { id = item.ProductId })" class="btn btn-danger btn-sm">Gỡ bỏ</a>
+                    </td>
+                </tr>
+            }
+        </tbody>
+    </table>
+
+    <h3 style="text-align: right;">
+        Tổng tiền: <span class="text-danger">@String.Format("{0:N0} VNĐ", ViewBag.TongTien)</span>
+    </h3>
+
+    <div style="text-align: right; margin-top: 15px;">
+        <a href="@Url.Action("DanhSach", "SanPham")" class="btn btn-secondary btn-default">Mua thêm</a>
+        <form method="post" action="@Url.Action("ThanhToan", "GioHang")" style="display: inline;">
+            <button type="submit" class="btn btn-success">Thanh toán</button>
+        </form>
+    </div>
+}
